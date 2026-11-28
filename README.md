@@ -49,7 +49,7 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 <div align="center">
 
 <details>
-  <summary>$\textsf{\color{Cornsilk}.˚❆ .˚comf \color{#B4D3DE}ships}$</summary>
+  <summary>$\textsf{\color{#B4D3DE}.˚❆ .˚comf \color{Cornsilk}ships}$</summary>
   <br>
   moonberry . fruitcake . mooncookie . basketvision . and cookievision
 </details>
