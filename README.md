@@ -28,7 +28,7 @@ $\color{#B4D3DE}{\text{pansexual / genderfluid / transmasc ‹𝟹}}$
 
 <div align="center">
 
-$\color{Cornsilk}{\text{۶۟ৎ basic DNI criteria.}}$
+$\color{Cornsilk}{\text{۶۟ৎ basic DNI criteria. i BLOCK freely}}$
 
 </div>
 
