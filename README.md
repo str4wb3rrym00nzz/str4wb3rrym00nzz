@@ -46,19 +46,12 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 
 </div>
 
-
-<div align="center">
-
-$\color{#B4D3DE}{\text{.˚❆ .˚comf ships,,, moonberry . fruitcake . mooncookie . basketvision . and cookievision}}$
-
-</div>
-
 <div align="center">
 
 <details>
-  <summary>$\textsf{\color{#E88D9A}click \color{#F5E8C7}this}$</summary>
+  <summary>$\textsf{\color{Cornsilk}.˚❆ .˚comf \color{#E8B3BC}ships}$</summary>
   <br>
-  Your hidden text goes here!
+  moonberry . fruitcake . mooncookie . basketvision . and cookievision
 </details>
 
 </div>
