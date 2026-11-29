@@ -59,9 +59,9 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 <div align="center">
   
 <details>
-  <summary>$\textsf{\color{#B4D3DE}ships \color{Cornsilk}DNI}$</summary>
+  <summary>$\textsf{\color{#E8B3BC}ships \color{Cornsilk}DNI}$</summary>
   <br>
-  $\color{#E8B3BC}{\text{moonflower}}$
+  $\color{#B4D3DE}{\text{moonflower}}$
 </details>
 
 </div>
