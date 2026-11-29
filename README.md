@@ -42,7 +42,7 @@ $\color{#E8B3BC}{\text{c+h when alone , dniup/f or w2i always.ᐟ.ᐟ}}$
 
 <div align="center">
 
-$\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood swings, and anger issues. so please, iwvec / dni when unwell . im not in the best mood quite often ૮◞ ‸ ◟ ა}}$
+$\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood swings, and anger issues. so please, iwvec or dni when unwell / upset . im not in the best mood quite often ૮◞ ‸ ◟ ა}}$
 
 </div>
 
