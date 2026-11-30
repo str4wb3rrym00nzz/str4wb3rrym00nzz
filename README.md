@@ -61,7 +61,7 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 <details>
   <summary>$\textsf{\color{#E8B3BC}ships \color{Cornsilk}DNI}$</summary>
   <br>
-  $\color{#B4D3DE}{\text{moonflower}}$
+  $\color{#B4D3DE}{\text{berryfunny . moonflower . berry cookie . and ornamentcookie}}$
 </details>
 
 </div>
