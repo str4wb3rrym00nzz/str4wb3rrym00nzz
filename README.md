@@ -77,6 +77,8 @@ $\color{Cornsilk}{\text{my current pt awards , thank you for adding me !}}$
 
 <img width="1609" height="233" alt="1000008025" src="https://github.com/user-attachments/assets/cf41553d-ce7f-4bce-a1d1-a6eb98fa58b5" />
 
+<img width="884" height="140" alt="1000008044" src="https://github.com/user-attachments/assets/35ee46ae-a69a-4621-bccc-edb7b8a6872b" />
+
 
 <img width="1080" height="176" alt="1000007771" src="https://github.com/user-attachments/assets/c748817f-5ad3-47e3-875b-0791f45e0e4e" />
 
