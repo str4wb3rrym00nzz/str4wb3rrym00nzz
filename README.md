@@ -69,7 +69,7 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 <img width="1080" height="163" alt="1000007775" src="https://github.com/user-attachments/assets/6fb4db0a-6326-43d7-84b3-1e837db91067" />
 
 
-$\color{Cornsilk}{\text{my current pt awards , thank you for adding me !}}$
+$\color{Cornsilk}{\text{all of my pt awards , thank you lots for adding me !}}$
 
 <img width="833" height="188" alt="1000007740" src="https://github.com/user-attachments/assets/d8021aba-f40a-4247-82ba-f7ed473ba9af" />
 
