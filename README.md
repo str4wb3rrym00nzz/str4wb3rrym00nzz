@@ -16,7 +16,7 @@ $\color{#E8B3BC}{\text{.𖥔 ݁ ˖ moon or sprout 𖹭}}$
 
 <div align="center">
 
-$\color{Cornsilk}{\text{she / him / any . 15}}$
+$\color{Cornsilk}{\text{she / him / any . 15 yrs}}$
 
 </div>
 
