@@ -10,13 +10,13 @@
 
 <div align="center">
 
-$\color{#E8B3BC}{\text{.𖥔 ݁ ˖ moon or sprout 𖹭}}$
+$\color{#E8B3BC}{\text{.𖥔 ݁ ˖ Moon or Sprout 𖹭}}$
 
 </div>
 
 <div align="center">
 
-$\color{Cornsilk}{\text{she / him / any . 15 yrs}}$
+$\color{Cornsilk}{\text{any . she / him pref . 15 yrs}}$
 
 </div>
 
