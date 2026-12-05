@@ -35,7 +35,7 @@ $\color{Cornsilk}{\text{۶۟ৎ basic DNI criteria. i BLOCK freely . DNC / INSP 
 
 <div align="center">
 
-$\color{#E8B3BC}{\text{inting depends on name.ᐟ.ᐟ}}$
+$\color{#E8B3BC}{\text{dniup/f , w2i , or ill int first.ᐟ.ᐟ}}$
 
 </div>
 
