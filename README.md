@@ -10,7 +10,7 @@
 
 <div align="center">
 
-$\color{#E8B3BC}{\text{.𖥔 ݁ ˖ Moon or Sprout 𖹭}}$
+$\color{#E8B3BC}{\text{.𖥔 ݁ ˖ Moon / Sprout 𖹭}}$
 
 </div>
 
