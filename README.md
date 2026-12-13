@@ -20,7 +20,7 @@ $\color{Cornsilk}{\text{any . she / him pref . 15 yrs}}$
 
 <div align="center">
 
-$\color{#B4D3DE}{\text{abrosexual / pansexual / genderfluid / transmasc ‹𝟹}}$
+$\color{#B4D3DE}{\text{abrosexual / genderfluid / transmasc ‹𝟹}}$
 
 </div>
 
