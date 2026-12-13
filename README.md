@@ -26,7 +26,7 @@ $\color{#B4D3DE}{\text{abrosexual / genderfluid / transmasc ‹𝟹}}$
 
 <div align="center">
 
-$\color{Cornsilk}{\text{۶۟ৎ BASIC DNI. i BLOCK freely . DNC / INSP MY SKINS PLEASE...}}$
+$\color{Cornsilk}{\text{۶۟ৎ BASIC DNI & dbls dniuid . i BLOCK freely . DNC / INSP MY SKINS PLEASE...}}$
 
 </div>
 
