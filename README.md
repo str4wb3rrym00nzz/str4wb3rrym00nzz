@@ -64,6 +64,12 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 
 </div>
 
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=315suqvw5htos6fywqwm7nrbd6oe&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false">
+  </a>
+</p>
+
 <img width="1080" height="163" alt="1000007775" src="https://github.com/user-attachments/assets/6fb4db0a-6326-43d7-84b3-1e837db91067" />
 
 
