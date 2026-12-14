@@ -64,8 +64,6 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood
 
 </div>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315suqvw5htos6fywqwm7nrbd6oe&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff4d73&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
-
 <img width="1080" height="163" alt="1000007775" src="https://github.com/user-attachments/assets/6fb4db0a-6326-43d7-84b3-1e837db91067" />
 
 
@@ -79,8 +77,12 @@ $\color{Cornsilk}{\text{all of my pt awards / nominations , thank you for adding
 
 <img width="884" height="140" alt="1000008044" src="https://github.com/user-attachments/assets/35ee46ae-a69a-4621-bccc-edb7b8a6872b" />
 
+<img width="1080" height="158" alt="1000008088" src="https://github.com/user-attachments/assets/56890ff8-7df5-401d-961f-6af8cb14d9a9" />
 
-<img width="1080" height="176" alt="1000007771" src="https://github.com/user-attachments/assets/c748817f-5ad3-47e3-875b-0791f45e0e4e" />
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315suqvw5htos6fywqwm7nrbd6oe&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff4d73&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
+<img width="1080" height="176" alt="1000007771" src="https://github.com/user-attachments/assets/059a93ca-2d23-4c45-b1e0-a31d4e644a30" />
+
 
 <img width="153" height="86" alt="1000007805" src="https://github.com/user-attachments/assets/6711c967-14f8-4360-97f9-911a13e28a9d" />
 
