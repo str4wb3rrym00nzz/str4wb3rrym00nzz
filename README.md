@@ -40,7 +40,7 @@ $\color{#E8B3BC}{\text{dniup/f , w2i , or ill int first.ᐟ.ᐟ}}$
 
 <div align="center">
 
-$\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, depression, mood swings, and anger issues. so please, iwvec or dni when unwell / upset . im not in the best mood quite often ૮◞ ‸ ◟ ა}}$
+$\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, severe depression, mood swings, and anger issues. so please, iwvec or dni when unwell / upset . im not in the best mood quite often ૮◞ ‸ ◟ ა}}$
 
 </div>
 
