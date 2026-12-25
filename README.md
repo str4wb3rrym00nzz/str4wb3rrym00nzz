@@ -49,7 +49,7 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, severe depressio
 <details>
   <summary>$\textsf{\color{#B4D3DE}.˚❆ .˚comf \color{Cornsilk}ships}$</summary>
   <br>
-  $\color{#E8B3BC}{\text{moonberry . fruitcake . candleberry . fruitworm . festiveberry . mooncookie . basketvision . cookievision . fossilbasket . and festivebasket}}$
+  $\color{#E8B3BC}{\text{moonberry . scentedberry . fruitcake . mooncookie . fruitworm . festiveberry . basketvision . cookievision . fossilbasket . and festivebasket}}$
 </details>
 
 </div>
