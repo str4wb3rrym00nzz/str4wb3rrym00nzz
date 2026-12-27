@@ -33,7 +33,7 @@ $\color{Cornsilk}{\text{۶۟ৎ BASIC DNI . i BLOCK freely . DNC / INSP MY SKINS
 
 <div align="center">
 
-$\color{#E8B3BC}{\text{dniup/f , w2i , or ill int first.ᐟ.ᐟ}}$
+$\color{#E8B3BC}{\text{always in party chat,, im not really comf in local so keep that in mind.ᐟ.ᐟ}}$
 
 </div>
 
