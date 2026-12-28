@@ -77,6 +77,9 @@ $\color{Cornsilk}{\text{all of my pt awards / nominations , thank you for adding
 
 <img width="884" height="140" alt="1000008044" src="https://github.com/user-attachments/assets/35ee46ae-a69a-4621-bccc-edb7b8a6872b" />
 
+<img width="965" height="212" alt="1000008204" src="https://github.com/user-attachments/assets/6d6a5717-1f62-462d-83a0-ce08dd189600" />
+
+
 <img width="1080" height="158" alt="1000008088" src="https://github.com/user-attachments/assets/56890ff8-7df5-401d-961f-6af8cb14d9a9" />
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=315suqvw5htos6fywqwm7nrbd6oe&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff4d73&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
