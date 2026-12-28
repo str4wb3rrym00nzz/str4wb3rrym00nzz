@@ -33,7 +33,7 @@ $\color{Cornsilk}{\text{۶۟ৎ BASIC DNI . i BLOCK freely . DNC / INSP MY SKINS
 
 <div align="center">
 
-$\color{#E8B3BC}{\text{always in party chat,, im not really comf in local so keep that in mind.ᐟ.ᐟ}}$
+$\color{#E8B3BC}{\text{always in party chat,, inting is ok whenever im alone unless my name says otherwise.ᐟ.ᐟ}}$
 
 </div>
 
@@ -57,7 +57,7 @@ $\color{Cornsilk}{\text{ׂ╰┈➤BEWARE ; i have severe ADHD, severe depressio
 <div align="center">
   
 <details>
-  <summary>$\textsf{\color{#E8B3BC}ships \color{Cornsilk}hvy DNI.}$</summary>
+  <summary>$\textsf{\color{#E8B3BC}ships \color{Cornsilk}hvy DNI / uf.}$</summary>
   <br>
   $\color{#B4D3DE}{\text{berryfunny . moonflower . berrycookie . knightberry . flameknight . and ornamentcookie}}$
 </details>
